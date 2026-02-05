@@ -1,0 +1,7 @@
+{
+  "name": "VaaniVerify Landing Page",
+  "description": "A premium, futuristic landing page for VaaniVerify by Auralytix, an AI-powered voice authenticity and fraud detection platform.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
